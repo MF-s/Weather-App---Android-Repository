@@ -1,0 +1,5 @@
+{
+  "appId": "com.weather.quasarapp",
+  "appName": "weather-app-mob",
+  "webDir": "dist/spa"
+}
